@@ -1,0 +1,9 @@
+Student Results:
+{'Roll_No': '101', 'Name': 'Ravi', 'Total': 270, 'Average': 90.0, 'Grade': 'A'}
+{'Roll_No': '102', 'Name': 'Raju', 'Total': 225, 'Average': 75.0, 'Grade': 'B'}
+{'Roll_No': '103', 'Name': 'Sai', 'Total': 195, 'Average': 65.0, 'Grade': 'C'}
+{'Roll_No': '104', 'Name': 'Krishna', 'Total': 165, 'Average': 55.0, 'Grade': 'D'}
+
+API Data Fetched Successfully!
+
+Data successfully saved to JSON file!

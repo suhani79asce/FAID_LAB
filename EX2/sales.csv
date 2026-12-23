@@ -1,0 +1,8 @@
+Product,Category,Quantity,Price
+Laptop,Electronics,10.0,50000
+Mobile,Electronics,20.0,15000
+Keyboard,Accessories,25.0,1000
+Mouse,Accessories,30.0,500
+Tablet,Electronics,15.0,20000
+Laptop,Electronics,10.0,50000
+Monitor,Electronics,,12000
